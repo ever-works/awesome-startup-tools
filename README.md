@@ -12,9 +12,9 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Growth & Marketing (73)](#growth--marketing)
 - [Hiring & HR (42)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
-- [Launch Platforms (38)](#launch-platforms)
+- [Launch Platforms (39)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
-- [Operations & Productivity (33)](#operations--productivity)
+- [Operations & Productivity (34)](#operations--productivity)
 - [Sales & CRM (52)](#sales--crm)
 
 
@@ -447,6 +447,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Awesome Indie](https://awesomeindie.com/) - Directory of indie products and tools where creators can submit their own. ([Read more](/details/awesome-indie.md)) `Launch Platform`
 - [Betalist](https://betalist.com/) - Directory where founders submit early-stage startups to find first users. ([Read more](/details/betalist.md)) `Launch Platform`
 - [BetaTesting](https://betatesting.com/) - Service that recruits testers for apps and hardware before launch. ([Read more](/details/betatesting.md)) `Launch Platform`
+- [CodeTrendy](https://codetrendy.com/) - Directory where builders list and discover new startups, dev tools and online products. ([Read more](/details/codetrendy.md)) `Launch Platform`
 - [Crozdesk](https://crozdesk.com/) - Software discovery site where vendors list products for buyers. ([Read more](/details/crozdesk.md)) `Launch Platform`
 - [Dealify](https://dealify.com/) - Marketplace for software and SaaS deals aimed at startups and small teams. ([Read more](/details/dealify.md)) `Launch Platform`
 - [Dev Community](https://dev.to/) - Developer community where authors publish posts and show-and-tell articles about what they built. ([Read more](/details/dev-community.md)) `Launch Platform`
@@ -542,6 +543,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Notion](https://www.notion.com/) - Workspace for notes, documents, wikis and databases with a free plan. ([Read more](/details/notion.md)) `Freemium`
 - [Obsidian](https://obsidian.md/) - Note-taking app that stores notes as local Markdown files. ([Read more](/details/obsidian.md)) `Freemium`
 - [Odoo](https://www.odoo.com/) - Suite of business apps including CRM, accounting and inventory, with an open-source community edition. ([Read more](/details/odoo.md)) `Open Source` `Freemium`
+- [Orkas](https://orkas.ai/) - Local-first desktop workspace where small teams coordinate AI agents to create research briefs, documents and slides from project files. ([Read more](/details/orkas.md)) `Open Source` `AI-Powered`
 - [Outline](https://www.getoutline.com/) - Open-source team knowledge base with a hosted option. ([Read more](/details/outline.md)) `Open Source` `Self-Hosted`
 - [Plane](https://plane.so/) - Open-source project management tool for issues, cycles and modules. ([Read more](/details/plane.md)) `Open Source` `Self-Hosted`
 - [Slab](https://slab.com/) - Team knowledge base for documentation. ([Read more](/details/slab.md)) `Freemium`
