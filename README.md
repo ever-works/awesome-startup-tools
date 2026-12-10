@@ -9,8 +9,8 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Building & Prototyping (81)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (29)](#fundraising-tools)
-- [Growth & Marketing (73)](#growth--marketing)
-- [Hiring & HR (42)](#hiring--hr)
+- [Growth & Marketing (74)](#growth--marketing)
+- [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
 - [Launch Platforms (39)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
@@ -329,6 +329,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Synthesia](https://www.synthesia.io/) - Creates videos with AI avatars from a text script. ([Read more](/details/synthesia.md)) `Freemium` `AI-Powered`
 - [Testimonial.to](https://testimonial.to/) - Tool for collecting text and video testimonials and embedding them on pages. ([Read more](/details/testimonial-to.md)) `Freemium`
 - [Tolt](https://tolt.com/) - Affiliate program manager for SaaS products. ([Read more](/details/tolt.md)) `Paid`
+- [Transformer.gg](https://transformer.gg/) - Marketplace for sponsored X and LinkedIn posts where creators set their own rate and startups or AI agents book deals via web or MCP. ([Read more](/details/transformer-gg.md)) `Free Plan` `AI-Powered`
 - [Trustpilot](https://www.trustpilot.com/) - Review platform where businesses gather and display customer reviews. ([Read more](/details/trustpilot.md)) `Freemium`
 - [Typefully](https://typefully.com/) - Writing and scheduling tool for X and other social posts with analytics. ([Read more](/details/typefully.md)) `Freemium`
 - [Userflow](https://www.userflow.com/) - Product tours and onboarding checklists for web apps. ([Read more](/details/userflow.md)) `Paid`
@@ -339,6 +340,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 ## Hiring & HR
 
 - [15Five](https://www.15five.com/) - Performance and engagement platform built around weekly check-ins. ([Read more](/details/15five.md)) `Paid`
+- [AI Agency Search](https://aiagencysearch.com/) - Directory for finding and hiring AI agencies, searchable by service, US city and industry. ([Read more](/details/ai-agency-search.md)) `Free Plan`
 - [Arc](https://arc.dev/) - Marketplace for hiring remote software developers. ([Read more](/details/arc.md)) `Paid`
 - [Ashby](https://www.ashbyhq.com/) - Applicant tracking system with scheduling, analytics and sourcing in one product. ([Read more](/details/ashby.md)) `Paid`
 - [BambooHR](https://www.bamboohr.com/) - HR software for records, onboarding, time off and performance. ([Read more](/details/bamboohr.md)) `Paid`
