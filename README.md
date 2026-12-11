@@ -9,7 +9,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Building & Prototyping (81)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (29)](#fundraising-tools)
-- [Growth & Marketing (74)](#growth--marketing)
+- [Growth & Marketing (75)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
 - [Launch Platforms (39)](#launch-platforms)
@@ -270,6 +270,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Bitly](https://bitly.com/) - Link shortener and management service with click tracking. ([Read more](/details/bitly.md)) `Freemium`
 - [Brevo](https://www.brevo.com/) - Email, SMS and marketing automation platform with a free plan. ([Read more](/details/brevo.md)) `Freemium`
 - [Buffer](https://buffer.com/) - Social media scheduling tool with a free plan for a few channels. ([Read more](/details/buffer.md)) `Freemium`
+- [BulkPublish](https://www.bulkpublish.com/) - BulkPublish lets a startup schedule and publish its social posts to 15 networks from one calendar and track the results, with a free plan for 3 channels. ([Read more](/details/bulkpublish.md)) `Freemium` `AI-Powered`
 - [Buttondown](https://buttondown.com/) - Newsletter tool with Markdown support and an API. ([Read more](/details/buttondown.md)) `Freemium`
 - [BuzzSumo](https://buzzsumo.com/) - Content research tool that shows what articles get shared and who shares them. ([Read more](/details/buzzsumo.md)) `Paid`
 - [Chameleon](https://www.chameleon.io/) - Tool for building in-app tours and prompts. ([Read more](/details/chameleon.md)) `Paid`
