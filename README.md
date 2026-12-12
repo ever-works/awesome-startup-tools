@@ -9,7 +9,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Building & Prototyping (81)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (29)](#fundraising-tools)
-- [Growth & Marketing (75)](#growth--marketing)
+- [Growth & Marketing (76)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
 - [Launch Platforms (39)](#launch-platforms)
@@ -335,6 +335,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Typefully](https://typefully.com/) - Writing and scheduling tool for X and other social posts with analytics. ([Read more](/details/typefully.md)) `Freemium`
 - [Userflow](https://www.userflow.com/) - Product tours and onboarding checklists for web apps. ([Read more](/details/userflow.md)) `Paid`
 - [Userpilot](https://userpilot.com/) - Product growth platform for onboarding, in-app messaging and analytics. ([Read more](/details/userpilot.md)) `Paid`
+- [Vidmoat](https://vidmoat.com/) - Agentic AI video editor: describe the video and its agent edits your footage on a real, editable timeline. ([Read more](/details/vidmoat.md)) `AI-Powered` `Freemium`
 - [Vidyard](https://www.vidyard.com/) - Video hosting and recording tool for sales and marketing. ([Read more](/details/vidyard.md)) `Freemium`
 - [Yoast SEO](https://yoast.com/) - SEO plugin for WordPress with on-page analysis and schema options. ([Read more](/details/yoast-seo.md)) `Freemium`
 
