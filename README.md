@@ -8,7 +8,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Banking & Finance (41)](#banking--finance)
 - [Building & Prototyping (81)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
-- [Fundraising Tools (29)](#fundraising-tools)
+- [Fundraising Tools (30)](#fundraising-tools)
 - [Growth & Marketing (76)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
@@ -236,6 +236,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Beautiful.ai](https://www.beautiful.ai/) - Presentation tool that lays out slides automatically. ([Read more](/details/beautiful-ai.md)) `Paid` `AI-Powered`
 - [Cake Equity](https://cakeequity.com/) - Cap table and share registry software with a free tier for small companies. ([Read more](/details/cake-equity.md)) `Freemium`
 - [Carta](https://carta.com/) - Cap table management and equity software for private companies, with 409A valuations and fund administration. ([Read more](/details/carta.md)) `Paid`
+- [Creditable Pitch Directory](https://creditable.vc/where-to-send-a-pitch-deck) - Compare investor application links, deck file limits and video requirements, then save a private CSV shortlist. ([Read more](/details/creditable-pitch-directory.md)) `Free Plan`
 - [Datasite](https://www.datasite.com/) - Virtual data room platform used for deals and fundraising. ([Read more](/details/datasite.md)) `Enterprise`
 - [Dealroom](https://dealroom.co/) - Data platform on startups, funding rounds and investors. ([Read more](/details/dealroom.md)) `Freemium`
 - [DocSend](https://www.docsend.com/) - Document sharing and tracking tool, often used to send pitch decks and data rooms to investors. ([Read more](/details/docsend.md)) `Paid`
