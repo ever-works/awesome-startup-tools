@@ -8,8 +8,8 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Banking & Finance (41)](#banking--finance)
 - [Building & Prototyping (81)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
-- [Fundraising Tools (29)](#fundraising-tools)
-- [Growth & Marketing (76)](#growth--marketing)
+- [Fundraising Tools (30)](#fundraising-tools)
+- [Growth & Marketing (77)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
 - [Launch Platforms (39)](#launch-platforms)
@@ -236,6 +236,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Beautiful.ai](https://www.beautiful.ai/) - Presentation tool that lays out slides automatically. ([Read more](/details/beautiful-ai.md)) `Paid` `AI-Powered`
 - [Cake Equity](https://cakeequity.com/) - Cap table and share registry software with a free tier for small companies. ([Read more](/details/cake-equity.md)) `Freemium`
 - [Carta](https://carta.com/) - Cap table management and equity software for private companies, with 409A valuations and fund administration. ([Read more](/details/carta.md)) `Paid`
+- [Creditable Pitch Directory](https://creditable.vc/where-to-send-a-pitch-deck) - Look up how a firm accepts a pitch, check deck formats and file limits, and export a shortlist of submission routes. ([Read more](/details/creditable-pitch-directory.md)) `Free Plan`
 - [Datasite](https://www.datasite.com/) - Virtual data room platform used for deals and fundraising. ([Read more](/details/datasite.md)) `Enterprise`
 - [Dealroom](https://dealroom.co/) - Data platform on startups, funding rounds and investors. ([Read more](/details/dealroom.md)) `Freemium`
 - [DocSend](https://www.docsend.com/) - Document sharing and tracking tool, often used to send pitch decks and data rooms to investors. ([Read more](/details/docsend.md)) `Paid`
@@ -264,6 +265,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 
 - [ActiveCampaign](https://www.activecampaign.com/) - Marketing automation and email platform with built-in CRM features. ([Read more](/details/activecampaign.md)) `Paid`
 - [AdEspresso](https://adespresso.com/) - Tool for creating and testing Facebook and Instagram ads. ([Read more](/details/adespresso.md)) `Paid`
+- [Adspy](https://www.adspy.sh/) - Ad research in your AI assistant: Adspy is an MCP server that lets Claude, ChatGPT, Claude Code or Codex search brands' public Meta and Google ads and read their organic TikTok, YouTube and Instagram posts, with counts and dates. ([Read more](/details/adspy.md)) `Paid` `AI-Powered`
 - [Ahrefs](https://ahrefs.com/) - SEO toolset for backlink analysis, keyword research and site audits, with a free webmaster tool tier. ([Read more](/details/ahrefs.md)) `Paid`
 - [Appcues](https://www.appcues.com/) - Builds in-app onboarding flows and announcements without code. ([Read more](/details/appcues.md)) `Paid`
 - [beehiiv](https://www.beehiiv.com/) - Newsletter platform with growth, referral and monetization features. ([Read more](/details/beehiiv.md)) `Freemium`
