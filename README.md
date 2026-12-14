@@ -15,7 +15,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Launch Platforms (39)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (34)](#operations--productivity)
-- [Sales & CRM (52)](#sales--crm)
+- [Sales & CRM (53)](#sales--crm)
 
 
 ## Analytics & Metrics
@@ -590,6 +590,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [HubSpot](https://www.hubspot.com/) - CRM platform with free tools for contacts, deals and email, plus paid marketing and sales suites. ([Read more](/details/hubspot.md)) `Freemium`
 - [Hunter](https://hunter.io/) - Finds and verifies professional email addresses for outreach. ([Read more](/details/hunter.md)) `Freemium`
 - [Instantly](https://instantly.ai/) - Cold email sending platform with inbox warm-up and lead database. ([Read more](/details/instantly.md)) `Paid`
+- [Lead Scorer](https://lead-scorer.com/) - CRM and outreach workspace for founders who sell B2B themselves. It finds and scores prospects against the criteria for each offer, drafts LinkedIn and email messages for approval, and works from Claude, ChatGPT or Codex over MCP. ([Read more](/details/lead-scorer.md)) `AI-Powered` `Free Plan` `Freemium`
 - [Leadfeeder](https://www.leadfeeder.com/) - Identifies which companies visit your website, shows what brought them and helps sales teams act on the most suitable ones. Formerly Dealfront. ([Read more](/details/leadfeeder.md)) `Enterprise`
 - [Lemlist](https://www.lemlist.com/) - Cold email and multichannel outreach tool. ([Read more](/details/lemlist.md)) `Paid`
 - [Lusha](https://www.lusha.com/) - Contact data tool for finding business emails and phone numbers. ([Read more](/details/lusha.md)) `Freemium`
