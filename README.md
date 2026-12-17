@@ -9,7 +9,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Building & Prototyping (82)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
-- [Growth & Marketing (77)](#growth--marketing)
+- [Growth & Marketing (78)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
 - [Launch Platforms (39)](#launch-platforms)
@@ -327,6 +327,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Serpstat](https://serpstat.com/) - All-in-one SEO platform with keyword, backlink and site audit tools. ([Read more](/details/serpstat.md)) `Paid`
 - [Short.io](https://short.io/) - Link shortener with branded domains and analytics. ([Read more](/details/short-io.md)) `Freemium`
 - [Skool](https://www.skool.com/) - Community and course platform with built-in discussion and classroom. ([Read more](/details/skool.md)) `Paid`
+- [SpokesX](https://www.spokesx.com/) - Cloud workspace for startups and lean marketing teams to produce script-driven AI spokesperson and prompt-based marketing videos with isolated brand spaces, reusable virtual actors, upfront credit quotes, pre-publish review, and local MP4 downloads. Paid plans from $49/month; free no-login planning tools. ([Read more](/details/spokesx.md)) `AI-Powered` `Paid`
 - [Sprout Social](https://sproutsocial.com/) - Social media management platform for publishing, engagement and reporting. ([Read more](/details/sprout-social.md)) `Paid`
 - [Substack](https://substack.com/) - Publishing platform for newsletters with optional paid subscriptions. ([Read more](/details/substack.md)) `Free Plan`
 - [Surfer SEO](https://surfer.ai/) - Platform for tracking and improving how often a brand is mentioned in AI answers and search results, with content tools for ranking. ([Read more](/details/surfer-seo.md)) `Paid`
