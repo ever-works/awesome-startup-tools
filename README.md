@@ -6,7 +6,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 
 - [Analytics & Metrics (45)](#analytics--metrics)
 - [Banking & Finance (41)](#banking--finance)
-- [Building & Prototyping (82)](#building--prototyping)
+- [Building & Prototyping (83)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
 - [Growth & Marketing (78)](#growth--marketing)
@@ -115,6 +115,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Adalo](https://www.adalo.com/) - No-code builder for mobile and web apps with a drag-and-drop editor. ([Read more](/details/adalo.md)) `Freemium`
 - [Airtable](https://www.airtable.com/) - Spreadsheet-style database with views, forms and automations used as a back end for small apps. ([Read more](/details/airtable.md)) `Freemium`
 - [Algolia](https://www.algolia.com/) - Hosted search API with a free tier. ([Read more](/details/algolia.md)) `Freemium`
+- [AnyShare](https://anyshare.ai/) - Turns any file, folder or .zip into a shareable page in seconds, including static HTML sites, PDFs and Markdown, with no signup needed to share. ([Read more](/details/anyshare.md)) `Freemium`
 - [Appsmith](https://www.appsmith.com/) - Open-source platform for building internal tools and admin panels with widgets and queries. ([Read more](/details/appsmith.md)) `Open Source` `Self-Hosted`
 - [Appwrite](https://appwrite.io/) - Open-source back-end platform with databases, authentication, storage and functions. ([Read more](/details/appwrite.md)) `Open Source` `Self-Hosted`
 - [Auth0](https://auth0.com/) - Identity platform for adding login, single sign-on and user management to apps. ([Read more](/details/auth0.md)) `Freemium`
