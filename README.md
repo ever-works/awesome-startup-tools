@@ -15,7 +15,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Launch Platforms (39)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (34)](#operations--productivity)
-- [Sales & CRM (53)](#sales--crm)
+- [Sales & CRM (54)](#sales--crm)
 
 
 ## Analytics & Metrics
@@ -608,6 +608,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Qwilr](https://qwilr.com/) - Web-based proposal and quote builder. ([Read more](/details/qwilr.md)) `Paid`
 - [RB2B](https://www.rb2b.com/) - Tool that identifies US website visitors for outreach. ([Read more](/details/rb2b.md)) `Freemium`
 - [Reply](https://reply.io/) - Sales engagement platform for email, LinkedIn and calls. ([Read more](/details/reply.md)) `Paid`
+- [Revenue Scout](https://revenuescout.ai/) - Finds public posts on Reddit, LinkedIn, X, Facebook, Instagram, TikTok and YouTube where people ask for what a business sells, checks each lead against the offer and drafts replies that the team reviews and posts from its own accounts. Claude and Codex can reach it over MCP. ([Read more](/details/revenue-scout.md)) `AI-Powered` `Paid`
 - [RocketReach](https://rocketreach.co/) - Contact lookup service for professionals' emails and phone numbers. ([Read more](/details/rocketreach.md)) `Freemium`
 - [Salesforce](https://www.salesforce.com/) - Large CRM platform with sales, service and marketing products. ([Read more](/details/salesforce.md)) `Enterprise`
 - [Salesloft](https://www.salesloft.com/) - Sales engagement platform for cadences and calls. ([Read more](/details/salesloft.md)) `Enterprise`
