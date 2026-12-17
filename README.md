@@ -6,7 +6,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 
 - [Analytics & Metrics (45)](#analytics--metrics)
 - [Banking & Finance (41)](#banking--finance)
-- [Building & Prototyping (81)](#building--prototyping)
+- [Building & Prototyping (82)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
 - [Growth & Marketing (77)](#growth--marketing)
@@ -154,6 +154,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Heroku](https://www.heroku.com/) - Platform as a service for deploying and running web apps. ([Read more](/details/heroku.md)) `Paid`
 - [Infisical](https://infisical.com/) - Open-source secrets management platform. ([Read more](/details/infisical.md)) `Open Source` `Freemium`
 - [Keycloak](https://www.keycloak.org/) - Open-source identity and access management server with single sign-on. ([Read more](/details/keycloak.md)) `Open Source` `Self-Hosted`
+- [Kite (kite.new)](https://kite.new/) - Design tool where AI agents and the team edit the same canvas and turn screens into working prototypes, with a hosted MCP server for Claude, ChatGPT, Cursor and Codex. ([Read more](/details/kite.md)) `AI-Powered` `Free Plan` `Freemium`
 - [Lovable](https://lovable.dev/) - AI app builder that generates web apps from text prompts. ([Read more](/details/lovable.md)) `Freemium` `AI-Powered`
 - [Meilisearch](https://www.meilisearch.com/) - Open-source search engine with a hosted cloud option. ([Read more](/details/meilisearch.md)) `Open Source` `Self-Hosted`
 - [MongoDB Atlas](https://www.mongodb.com/atlas) - Hosted MongoDB service with a free shared cluster. ([Read more](/details/mongodb-atlas.md)) `Freemium`
