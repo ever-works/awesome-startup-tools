@@ -9,10 +9,10 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Building & Prototyping (83)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
-- [Growth & Marketing (78)](#growth--marketing)
+- [Growth & Marketing (79)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
-- [Launch Platforms (39)](#launch-platforms)
+- [Launch Platforms (40)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (34)](#operations--productivity)
 - [Sales & CRM (54)](#sales--crm)
@@ -304,6 +304,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Mailchimp](https://mailchimp.com/) - Email marketing platform with a free tier, landing pages and audience tools. ([Read more](/details/mailchimp.md)) `Freemium`
 - [MailerLite](https://www.mailerlite.com/) - Email marketing tool with automations and landing pages and a free tier. ([Read more](/details/mailerlite.md)) `Freemium`
 - [Mangools](https://mangools.com/) - Set of SEO tools including KWFinder for keyword research and SERPChecker. ([Read more](/details/mangools.md)) `Paid`
+- [Marly Studio](https://marly.studio/) - AI shorts clipper: upload a long video or stream recording (MP4, M4V, MOV, MKV or WebM) or import a public Twitch, Kick or TikTok VOD link, review AI-picked vertical 9:16 clips with burned-in captions, up to 60fps, and the reason each was picked, then download them as MP4s. Free without sign-up for 3 jobs a week; paid plans from $9/mo remove the watermark. ([Read more](/details/marly-studio.md)) `Freemium` `Free Plan` `AI-Powered`
 - [Mautic](https://www.mautic.org/) - Open-source marketing automation platform. ([Read more](/details/mautic.md)) `Open Source` `Self-Hosted`
 - [Metricool](https://metricool.com/) - Social media planner and analytics tool with a free plan. ([Read more](/details/metricool.md)) `Freemium`
 - [Moz](https://moz.com/) - SEO software for keyword research, rank tracking and link analysis. ([Read more](/details/moz.md)) `Paid`
@@ -481,6 +482,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [SaaSHub](https://www.saashub.com/) - Software directory where vendors list a product and users compare alternatives. ([Read more](/details/saashub.md)) `Launch Platform`
 - [SaaSworthy](https://www.saasworthy.com/) - Software listing site where vendors can add a product profile. ([Read more](/details/saasworthy.md)) `Launch Platform`
 - [SideProjectors](https://www.sideprojectors.com/) - Marketplace where makers list side projects for sale or look for partners. ([Read more](/details/sideprojectors.md)) `Launch Platform`
+- [SitePatent](https://sitepatent.com/) - Discovery site where makers submit startups, tools and online products, screened and sorted by category and tech stack. ([Read more](/details/sitepatent.md)) `Launch Platform` `Freemium`
 - [Starter Story](https://www.starterstory.com/) - Searchable database of researched small businesses with source-checked figures, plus founder interviews and a way to submit a story. ([Read more](/details/starter-story.md)) `Launch Platform`
 - [Startup Ranking](https://www.startupranking.com/) - Ranking of startups by traffic and social data, where founders add their company profile. ([Read more](/details/startup-ranking.md)) `Launch Platform`
 - [Startup Stash](https://startupstash.com/) - Curated directory of tools and resources for startups with a submission form for new tools. ([Read more](/details/startup-stash.md)) `Launch Platform`
