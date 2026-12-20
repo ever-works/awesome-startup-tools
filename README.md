@@ -14,7 +14,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Idea Validation & Research (56)](#idea-validation--research)
 - [Launch Platforms (40)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
-- [Operations & Productivity (34)](#operations--productivity)
+- [Operations & Productivity (35)](#operations--productivity)
 - [Sales & CRM (54)](#sales--crm)
 
 
@@ -557,6 +557,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Orkas](https://orkas.ai/) - Local-first desktop workspace where small teams coordinate AI agents to create research briefs, documents and slides from project files. ([Read more](/details/orkas.md)) `Open Source` `AI-Powered`
 - [Outline](https://www.getoutline.com/) - Open-source team knowledge base with a hosted option. ([Read more](/details/outline.md)) `Open Source` `Self-Hosted`
 - [Plane](https://plane.so/) - Open-source project management tool for issues, cycles and modules. ([Read more](/details/plane.md)) `Open Source` `Self-Hosted`
+- [ReMynd](https://remyndai.com/) - Desktop app for Mac (Apple silicon, macOS 15 or later) and Windows 11 that records your screen and calls and makes them searchable, with the index stored on your computer by default. A local MCP server and a read-only CLI let Claude Code, Codex and other agents look up what you worked on. ([Read more](/details/remynd.md)) `Freemium` `AI-Powered`
 - [Slab](https://slab.com/) - Team knowledge base for documentation. ([Read more](/details/slab.md)) `Freemium`
 - [Slack](https://slack.com/) - Team messaging platform with channels, threads and integrations, and a free plan. ([Read more](/details/slack.md)) `Freemium`
 - [Superhuman](https://superhuman.com/) - AI productivity suite built around a fast email client, with docs and AI assistance across the apps people work in. ([Read more](/details/superhuman.md)) `Paid`
