@@ -555,6 +555,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Orkas](https://orkas.ai/) - Local-first desktop workspace where small teams coordinate AI agents to create research briefs, documents and slides from project files. ([Read more](/details/orkas.md)) `Open Source` `AI-Powered`
 - [Outline](https://www.getoutline.com/) - Open-source team knowledge base with a hosted option. ([Read more](/details/outline.md)) `Open Source` `Self-Hosted`
 - [Plane](https://plane.so/) - Open-source project management tool for issues, cycles and modules. ([Read more](/details/plane.md)) `Open Source` `Self-Hosted`
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. `Freemium`
 - [Slab](https://slab.com/) - Team knowledge base for documentation. ([Read more](/details/slab.md)) `Freemium`
 - [Slack](https://slack.com/) - Team messaging platform with channels, threads and integrations, and a free plan. ([Read more](/details/slack.md)) `Freemium`
 - [Superhuman](https://superhuman.com/) - AI productivity suite built around a fast email client, with docs and AI assistance across the apps people work in. ([Read more](/details/superhuman.md)) `Paid`
