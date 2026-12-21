@@ -5,7 +5,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 ## 📑 Table of Contents
 
 - [Analytics & Metrics (45)](#analytics--metrics)
-- [Banking & Finance (41)](#banking--finance)
+- [Banking & Finance (42)](#banking--finance)
 - [Building & Prototyping (83)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
@@ -71,6 +71,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Airwallex](https://www.airwallex.com/) - Global business account and payments platform. ([Read more](/details/airwallex.md)) `Paid`
 - [Akaunting](https://akaunting.com/) - Open-source online accounting software. ([Read more](/details/akaunting.md)) `Open Source` `Self-Hosted`
 - [Anrok](https://www.anrok.com/) - Sales tax compliance for software companies. ([Read more](/details/anrok.md)) `Paid`
+- [Appbooks](https://oktaspot.com/appbooks/) - Browser bookkeeping tool for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Files stay on the device. ([Read more](/details/appbooks.md)) `Freemium` `Free Plan`
 - [Avalara](https://www.avalara.com/) - Tax compliance automation platform. ([Read more](/details/avalara.md)) `Enterprise`
 - [BILL](https://www.bill.com/) - Accounts payable and receivable automation. ([Read more](/details/bill.md)) `Paid`
 - [Bluevine](https://www.bluevine.com/) - Business checking and credit for small companies. ([Read more](/details/bluevine.md)) `Freemium`
