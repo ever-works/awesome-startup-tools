@@ -15,7 +15,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Launch Platforms (40)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (35)](#operations--productivity)
-- [Sales & CRM (54)](#sales--crm)
+- [Sales & CRM (55)](#sales--crm)
 
 
 ## Analytics & Metrics
@@ -591,6 +591,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Fathom](https://www.fathom.ai/) - Meeting recorder with free transcripts and summaries. ([Read more](/details/fathom.md)) `Freemium` `AI-Powered`
 - [Findymail](https://www.findymail.com/) - Email finder and verifier for outreach. ([Read more](/details/findymail.md)) `Paid`
 - [Fireflies](https://fireflies.ai/) - Meeting recorder that transcribes and summarizes calls. ([Read more](/details/fireflies.md)) `Freemium` `AI-Powered`
+- [FirstSales](https://firstsales.io/) - AI SDR for cold email that finds leads, verifies addresses, writes a personal email per prospect and follows up. Plans from $29 a month. ([Read more](/details/firstsales.md)) `AI-Powered` `Paid`
 - [Folk](https://www.folk.app/) - Lightweight CRM for managing relationships and outreach. ([Read more](/details/folk.md)) `Paid`
 - [Freshsales](https://www.freshworks.com/crm/sales/) - Sales CRM from Freshworks with a free plan. ([Read more](/details/freshsales.md)) `Freemium`
 - [Gong](https://www.gong.io/) - Revenue intelligence platform that records and analyzes sales calls. ([Read more](/details/gong.md)) `Enterprise`
