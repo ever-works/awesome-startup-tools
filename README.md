@@ -9,7 +9,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Building & Prototyping (83)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
-- [Growth & Marketing (79)](#growth--marketing)
+- [Growth & Marketing (80)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
 - [Launch Platforms (40)](#launch-platforms)
@@ -271,6 +271,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Adspy](https://www.adspy.sh/) - Ad research in your AI assistant: Adspy is an MCP server that lets Claude, ChatGPT, Claude Code or Codex search brands' public Meta and Google ads and read their organic TikTok, YouTube and Instagram posts, with counts and dates. ([Read more](/details/adspy.md)) `Paid` `AI-Powered`
 - [Ahrefs](https://ahrefs.com/) - SEO toolset for backlink analysis, keyword research and site audits, with a free webmaster tool tier. ([Read more](/details/ahrefs.md)) `Paid`
 - [Appcues](https://www.appcues.com/) - Builds in-app onboarding flows and announcements without code. ([Read more](/details/appcues.md)) `Paid`
+- [B2B Influencers](https://b2binfluencer.marketing/) - Find B2B newsletters, podcasts and creators by topic, check past sponsor mentions and compare published rates. Search is free. ([Read more](/details/b2b-influencers.md)) `Freemium`
 - [beehiiv](https://www.beehiiv.com/) - Newsletter platform with growth, referral and monetization features. ([Read more](/details/beehiiv.md)) `Freemium`
 - [Bitly](https://bitly.com/) - Link shortener and management service with click tracking. ([Read more](/details/bitly.md)) `Freemium`
 - [Brevo](https://www.brevo.com/) - Email, SMS and marketing automation platform with a free plan. ([Read more](/details/brevo.md)) `Freemium`
