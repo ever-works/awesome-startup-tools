@@ -12,7 +12,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Growth & Marketing (80)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (56)](#idea-validation--research)
-- [Launch Platforms (40)](#launch-platforms)
+- [Launch Platforms (41)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (35)](#operations--productivity)
 - [Sales & CRM (55)](#sales--crm)
@@ -491,6 +491,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [StartupBase](https://startupbase.io/) - Database of startups where founders submit their company to be listed. ([Read more](/details/startupbase.md)) `Launch Platform`
 - [Startups Gallery](https://startups.gallery/) - Curated gallery of startups and their design, with submissions open to founders. ([Read more](/details/startups-gallery.md)) `Launch Platform`
 - [TinyLaunch](https://www.tinylaunch.com/) - Launch site for small products where makers post their projects and gather votes. ([Read more](/details/tinylaunch.md)) `Launch Platform`
+- [Tool Index](https://toolindex.net/) - Directory of AI tools, SaaS and developer software where makers can submit their product. ([Read more](/details/tool-index.md)) `Launch Platform`
 - [Twelve Tools](https://twelve.tools/) - Directory of tools and startups where makers can submit their product. ([Read more](/details/twelve-tools.md)) `Launch Platform`
 - [Uneed](https://www.uneed.best/) - Launch platform where makers submit products to be ranked and shown to an audience of early adopters. ([Read more](/details/uneed.md)) `Launch Platform`
 - [Website Hunt](https://www.websitehunt.co/) - Community for sharing and voting on new websites and web products. ([Read more](/details/website-hunt.md)) `Launch Platform`
