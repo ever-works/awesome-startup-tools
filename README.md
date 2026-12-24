@@ -11,8 +11,8 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Fundraising Tools (30)](#fundraising-tools)
 - [Growth & Marketing (80)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
-- [Idea Validation & Research (56)](#idea-validation--research)
-- [Launch Platforms (41)](#launch-platforms)
+- [Idea Validation & Research (57)](#idea-validation--research)
+- [Launch Platforms (42)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (35)](#operations--productivity)
 - [Sales & CRM (55)](#sales--crm)
@@ -430,6 +430,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Productboard](https://www.productboard.com/) - Product management platform that gathers customer feedback and links it to roadmap items. ([Read more](/details/productboard.md)) `Paid`
 - [Prolific](https://www.prolific.com/) - Platform that recruits vetted participants for surveys and research studies, paid per response. ([Read more](/details/prolific.md)) `Paid`
 - [Qualtrics](https://www.qualtrics.com/) - Experience management and survey platform with a free account for basic surveys. ([Read more](/details/qualtrics.md)) `Enterprise`
+- [QuestionPunk](https://www.questionpunk.com/) - Survey and interview tool for testing ideas, concepts and pricing with target customers. An AI interviewer asks follow-up questions by text or voice, and results come back as reports and cross-tabs. ([Read more](/details/questionpunk.md)) `Freemium` `Free Plan` `AI-Powered`
 - [Refiner](https://refiner.io/) - In-app micro-survey tool for SaaS products. ([Read more](/details/refiner.md)) `Freemium`
 - [Respondent](https://www.respondent.io/) - Marketplace for recruiting people to take part in customer interviews and usability studies. ([Read more](/details/respondent.md)) `Paid`
 - [Similarweb](https://www.similarweb.com/) - Web analytics service that estimates traffic and audience data for any website, used for competitor research. ([Read more](/details/similarweb.md)) `Freemium`
@@ -490,6 +491,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Startup Stash](https://startupstash.com/) - Curated directory of tools and resources for startups with a submission form for new tools. ([Read more](/details/startup-stash.md)) `Launch Platform`
 - [StartupBase](https://startupbase.io/) - Database of startups where founders submit their company to be listed. ([Read more](/details/startupbase.md)) `Launch Platform`
 - [Startups Gallery](https://startups.gallery/) - Curated gallery of startups and their design, with submissions open to founders. ([Read more](/details/startups-gallery.md)) `Launch Platform`
+- [Stepthrough](https://ynteractive.com/content/ai-tools/submit) - AI tools directory by Ynteractive where makers can submit their tool for free, with a submit API for AI agents. ([Read more](/details/stepthrough.md)) `Launch Platform`
 - [TinyLaunch](https://www.tinylaunch.com/) - Launch site for small products where makers post their projects and gather votes. ([Read more](/details/tinylaunch.md)) `Launch Platform`
 - [Tool Index](https://toolindex.net/) - Directory of AI tools, SaaS and developer software where makers can submit their product. ([Read more](/details/tool-index.md)) `Launch Platform`
 - [Twelve Tools](https://twelve.tools/) - Directory of tools and startups where makers can submit their product. ([Read more](/details/twelve-tools.md)) `Launch Platform`
