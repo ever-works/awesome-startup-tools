@@ -15,7 +15,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Launch Platforms (42)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (35)](#operations--productivity)
-- [Sales & CRM (55)](#sales--crm)
+- [Sales & CRM (57)](#sales--crm)
 
 
 ## Analytics & Metrics
@@ -581,6 +581,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Aircall](https://aircall.io/) - Cloud phone system for sales and support teams. ([Read more](/details/aircall.md)) `Paid`
 - [Apollo](https://www.apollo.io/) - Contact database and outreach platform with a free plan. ([Read more](/details/apollo.md)) `Freemium`
 - [Attio](https://attio.com/) - Customizable CRM that builds its data model around your own objects. ([Read more](/details/attio.md)) `Freemium`
+- [Autotouch AI](https://www.autotouch.ai/) - Sales engagement platform where AI agents research prospects, find work emails and mobile numbers, and draft outreach. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. ([Read more](/details/autotouch-ai.md)) `AI-Powered` `Paid` `Enterprise`
 - [Avoma](https://www.avoma.com/) - Meeting assistant for notes and conversation insights. ([Read more](/details/avoma.md)) `Paid` `AI-Powered`
 - [Cal.com](https://cal.com/) - Open-source scheduling platform that can be self-hosted. ([Read more](/details/cal-com.md)) `Open Source` `Self-Hosted`
 - [Calendly](https://calendly.com/) - Scheduling tool that lets people book meetings from shared availability. ([Read more](/details/calendly.md)) `Freemium`
@@ -604,6 +605,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Instantly](https://instantly.ai/) - Cold email sending platform with inbox warm-up and lead database. ([Read more](/details/instantly.md)) `Paid`
 - [Lead Scorer](https://lead-scorer.com/) - CRM and outreach workspace for founders who sell B2B themselves. It finds and scores prospects against the criteria for each offer, drafts LinkedIn and email messages for approval, and works from Claude, ChatGPT or Codex over MCP. ([Read more](/details/lead-scorer.md)) `AI-Powered` `Free Plan` `Freemium`
 - [Leadfeeder](https://www.leadfeeder.com/) - Identifies which companies visit your website, shows what brought them and helps sales teams act on the most suitable ones. Formerly Dealfront. ([Read more](/details/leadfeeder.md)) `Enterprise`
+- [Leadsets](https://www.leadsets.ai/) - B2B contact data API and remote MCP server for AI agents, with people and company search, enrichment and email verification. ([Read more](/details/leadsets.md)) `Freemium` `AI-Powered`
 - [Lemlist](https://www.lemlist.com/) - Cold email and multichannel outreach tool. ([Read more](/details/lemlist.md)) `Paid`
 - [Lusha](https://www.lusha.com/) - Contact data tool for finding business emails and phone numbers. ([Read more](/details/lusha.md)) `Freemium`
 - [Mailshake](https://mailshake.com/) - Cold email and sales engagement tool. ([Read more](/details/mailshake.md)) `Paid`
