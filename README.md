@@ -4,22 +4,23 @@ A curated directory of tools and services for early-stage startups: validation, 
 
 ## 📑 Table of Contents
 
-- [Analytics & Metrics (45)](#analytics--metrics)
-- [Banking & Finance (42)](#banking--finance)
+- [Analytics & Metrics (46)](#analytics--metrics)
+- [Banking & Finance (43)](#banking--finance)
 - [Building & Prototyping (83)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
-- [Growth & Marketing (80)](#growth--marketing)
+- [Growth & Marketing (81)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (57)](#idea-validation--research)
 - [Launch Platforms (42)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
-- [Operations & Productivity (35)](#operations--productivity)
+- [Operations & Productivity (36)](#operations--productivity)
 - [Sales & CRM (57)](#sales--crm)
 
 
 ## Analytics & Metrics
 
+- [12happy](https://www.12hpy.com/) - Uptime monitoring, alerts and a status page for a startup's website, API and servers. ([Read more](/details/12happy.md)) `Freemium` `Free Plan`
 - [Airbyte](https://airbyte.com/) - Open-source data integration platform for moving data between systems. ([Read more](/details/airbyte.md)) `Open Source` `Freemium`
 - [Amplitude](https://amplitude.com/) - Product analytics platform for tracking user behavior, funnels and retention. ([Read more](/details/amplitude.md)) `Freemium`
 - [Apache Superset](https://superset.apache.org/) - Open-source data exploration and dashboard platform. ([Read more](/details/apache-superset.md)) `Open Source` `Self-Hosted`
@@ -100,6 +101,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Qonto](https://qonto.com/) - Business banking for European small companies. ([Read more](/details/qonto.md)) `Paid`
 - [Quaderno](https://quaderno.io/) - Sales tax calculation and invoicing for online sellers. ([Read more](/details/quaderno.md)) `Paid`
 - [QuickBooks](https://quickbooks.intuit.com/) - Accounting software for invoicing, expenses and reports. ([Read more](/details/quickbooks.md)) `Paid`
+- [QuickSinq](https://quicksinq.com/) - Bookkeeping sync that brings PayPal Business sales and fees into Wave Accounting as separate entries, after the user has reviewed them. ([Read more](/details/quicksinq.md)) `Paid`
 - [Ramp](https://ramp.com/) - Corporate cards and spend management with a free plan. ([Read more](/details/ramp.md)) `Freemium`
 - [Relay](https://relayfi.com/) - Business banking with multiple accounts and team access, with a free plan. ([Read more](/details/relay.md)) `Freemium`
 - [Revolut Business](https://www.revolut.com/business/) - Business account with multi-currency features. ([Read more](/details/revolut-business.md)) `Freemium`
@@ -314,6 +316,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [OneSignal](https://onesignal.com/) - Push notification, email and in-app messaging service with a free tier. ([Read more](/details/onesignal.md)) `Freemium`
 - [Optimizely](https://www.optimizely.com/) - Experimentation and content platform for A/B testing websites. ([Read more](/details/optimizely.md)) `Enterprise`
 - [OptinMonster](https://optinmonster.com/) - Pop-up and lead capture tool for websites. ([Read more](/details/optinmonster.md)) `Paid`
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) - Connector that lets founders draft, review and schedule social posts for their brand from an AI app, on X, Facebook, Instagram, Threads and Bluesky. ([Read more](/details/overdrive-lab-agent.md)) `AI-Powered` `Paid`
 - [PartnerStack](https://partnerstack.com/) - Partner and affiliate program platform for software companies. ([Read more](/details/partnerstack.md)) `Enterprise`
 - [Postiz](https://postiz.com/) - Open-source social media scheduling tool. ([Read more](/details/postiz.md)) `Open Source` `Self-Hosted`
 - [PR Newswire](https://www.prnewswire.com/) - Press release distribution service. ([Read more](/details/pr-newswire.md)) `Paid`
@@ -568,6 +571,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Superhuman](https://superhuman.com/) - AI productivity suite built around a fast email client, with docs and AI assistance across the apps people work in. ([Read more](/details/superhuman.md)) `Paid`
 - [Taiga](https://www.taiga.io/) - Open-source project management tool for agile teams. ([Read more](/details/taiga.md)) `Open Source` `Self-Hosted`
 - [Tailscale](https://tailscale.com/) - Mesh VPN built on WireGuard with a free personal plan. ([Read more](/details/tailscale.md)) `Freemium`
+- [Take Dictation](https://takedictation.com/) - Mac dictation app for writing email, notes and documents by voice in any app. English only; speech is processed on the Mac and never uploaded. ([Read more](/details/take-dictation.md)) `Paid`
 - [Todoist](https://www.todoist.com/) - Task manager for personal and team to-do lists. ([Read more](/details/todoist.md)) `Freemium`
 - [Toggl Track](https://toggl.com/track/) - Time tracking tool with a free plan for small teams. ([Read more](/details/toggl-track.md)) `Freemium`
 - [Trello](https://trello.com/) - Card-based boards for task tracking with a free plan. ([Read more](/details/trello.md)) `Freemium`
