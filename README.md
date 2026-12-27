@@ -7,9 +7,9 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Analytics & Metrics (47)](#analytics--metrics)
 - [Banking & Finance (43)](#banking--finance)
 - [Building & Prototyping (83)](#building--prototyping)
-- [Customer Support (31)](#customer-support)
+- [Customer Support (32)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
-- [Growth & Marketing (83)](#growth--marketing)
+- [Growth & Marketing (84)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (57)](#idea-validation--research)
 - [Launch Platforms (42)](#launch-platforms)
@@ -205,6 +205,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Beamer](https://www.getbeamer.com/) - Changelog and in-app announcement tool. ([Read more](/details/beamer.md)) `Freemium`
 - [Botpress](https://botpress.com/) - Platform for building AI chatbots and agents. ([Read more](/details/botpress.md)) `Open Source` `Freemium` `AI-Powered`
 - [Chatwoot](https://www.chatwoot.com/) - Open-source customer support platform with live chat and shared inbox. ([Read more](/details/chatwoot.md)) `Open Source` `Self-Hosted`
+- [Communicate](https://communicate.so/) - AI support agent that answers customers from your help content, runs only the tasks you allow and hands off to a teammate when a person is needed. ([Read more](/details/communicate.md)) `AI-Powered` `Paid`
 - [Crisp](https://crisp.chat/) - Live chat and customer messaging with a free plan. ([Read more](/details/crisp.md)) `Freemium`
 - [Dixa](https://www.dixa.com/) - Customer service platform for conversations across channels. ([Read more](/details/dixa.md)) `Paid`
 - [Document360](https://document360.com/) - Knowledge base software for product documentation. ([Read more](/details/document360.md)) `Paid`
@@ -274,6 +275,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Adspy](https://www.adspy.sh/) - Ad research in your AI assistant: Adspy is an MCP server that lets Claude, ChatGPT, Claude Code or Codex search brands' public Meta and Google ads and read their organic TikTok, YouTube and Instagram posts, with counts and dates. ([Read more](/details/adspy.md)) `Paid` `AI-Powered`
 - [Ahrefs](https://ahrefs.com/) - SEO toolset for backlink analysis, keyword research and site audits, with a free webmaster tool tier. ([Read more](/details/ahrefs.md)) `Paid`
 - [Appcues](https://www.appcues.com/) - Builds in-app onboarding flows and announcements without code. ([Read more](/details/appcues.md)) `Paid`
+- [Autoposting](https://autoposting.ai/) - Social media scheduling and publishing tool for X, LinkedIn, Instagram, Threads and YouTube, with an MCP server for AI agents. ([Read more](/details/autoposting.md)) `Paid`
 - [B2B Influencers](https://b2binfluencer.marketing/) - Find B2B newsletters, podcasts and creators by topic, check past sponsor mentions and compare published rates. Search is free. ([Read more](/details/b2b-influencers.md)) `Freemium`
 - [beehiiv](https://www.beehiiv.com/) - Newsletter platform with growth, referral and monetization features. ([Read more](/details/beehiiv.md)) `Freemium`
 - [Bitly](https://bitly.com/) - Link shortener and management service with click tracking. ([Read more](/details/bitly.md)) `Freemium`
