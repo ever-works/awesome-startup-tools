@@ -4,12 +4,12 @@ A curated directory of tools and services for early-stage startups: validation, 
 
 ## 📑 Table of Contents
 
-- [Analytics & Metrics (46)](#analytics--metrics)
+- [Analytics & Metrics (47)](#analytics--metrics)
 - [Banking & Finance (43)](#banking--finance)
 - [Building & Prototyping (83)](#building--prototyping)
 - [Customer Support (31)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
-- [Growth & Marketing (81)](#growth--marketing)
+- [Growth & Marketing (83)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
 - [Idea Validation & Research (57)](#idea-validation--research)
 - [Launch Platforms (42)](#launch-platforms)
@@ -66,6 +66,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Umami](https://umami.is/) - Open-source privacy-focused website analytics. ([Read more](/details/umami.md)) `Open Source` `Self-Hosted`
 - [Uptime Kuma](https://uptime.kuma.pet/) - Open-source self-hosted uptime monitoring tool. ([Read more](/details/uptime-kuma.md)) `Open Source` `Self-Hosted`
 - [UptimeRobot](https://uptimerobot.com/) - Website uptime monitoring with a free plan. ([Read more](/details/uptimerobot.md)) `Freemium`
+- [Upwatchly](https://upwatchly.com/) - Track website availability and missed background jobs, with Telegram alerts and a public status page for customers. ([Read more](/details/upwatchly.md)) `Freemium` `Free Plan`
 
 ## Banking & Finance
 
@@ -329,11 +330,13 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Riverside](https://riverside.com/) - Browser-based studio for recording podcasts and video interviews. ([Read more](/details/riverside.md)) `Freemium`
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - Desktop crawler that audits a website's links, titles and technical SEO issues; free for up to 500 URLs. ([Read more](/details/screaming-frog.md)) `Freemium`
 - [SE Ranking](https://seranking.com/) - SEO platform with rank tracking, site audits and competitor research. ([Read more](/details/se-ranking.md)) `Paid`
+- [Seda Ads](https://sedaads.com/en/) - Self-serve pay-per-click ad network for websites and Telegram channels, with clicks from $0.02 and country, device and hour filters. A new network by UltraTechAI OÜ in Estonia. ([Read more](/details/seda-ads.md)) `Paid`
 - [Semrush](https://www.semrush.com/) - Marketing suite covering keyword research, site audits, ad research and competitor analysis. ([Read more](/details/semrush.md)) `Freemium`
 - [Senja](https://senja.io/) - Collects and displays customer testimonials on a site. ([Read more](/details/senja.md)) `Freemium`
 - [Serpstat](https://serpstat.com/) - All-in-one SEO platform with keyword, backlink and site audit tools. ([Read more](/details/serpstat.md)) `Paid`
 - [Short.io](https://short.io/) - Link shortener with branded domains and analytics. ([Read more](/details/short-io.md)) `Freemium`
 - [Skool](https://www.skool.com/) - Community and course platform with built-in discussion and classroom. ([Read more](/details/skool.md)) `Paid`
+- [Sofia](https://www.sofia-post.com/en) - Social media planning and scheduling for small teams using their own photos. ([Read more](/details/sofia.md)) `Freemium` `Free Plan`
 - [SpokesX](https://www.spokesx.com/) - Cloud workspace for startups and lean marketing teams to produce script-driven AI spokesperson and prompt-based marketing videos with isolated brand spaces, reusable virtual actors, upfront credit quotes, pre-publish review, and local MP4 downloads. Paid plans from $49/month; free no-login planning tools. ([Read more](/details/spokesx.md)) `AI-Powered` `Paid`
 - [Sprout Social](https://sproutsocial.com/) - Social media management platform for publishing, engagement and reporting. ([Read more](/details/sprout-social.md)) `Paid`
 - [Substack](https://substack.com/) - Publishing platform for newsletters with optional paid subscriptions. ([Read more](/details/substack.md)) `Free Plan`
