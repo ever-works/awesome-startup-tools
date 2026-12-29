@@ -15,7 +15,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Launch Platforms (42)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (36)](#operations--productivity)
-- [Sales & CRM (57)](#sales--crm)
+- [Sales & CRM (58)](#sales--crm)
 
 
 ## Analytics & Metrics
@@ -589,6 +589,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 ## Sales & CRM
 
 - [Aircall](https://aircall.io/) - Cloud phone system for sales and support teams. ([Read more](/details/aircall.md)) `Paid`
+- [Airscale](https://airscale.io) - B2B prospecting and lead enrichment platform that builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads using 50+ data providers and AI research tools. Includes an API and a remote MCP server with 45 tools. ([Read more](/details/airscale.md)) `Paid` `AI-Powered`
 - [Apollo](https://www.apollo.io/) - Contact database and outreach platform with a free plan. ([Read more](/details/apollo.md)) `Freemium`
 - [Attio](https://attio.com/) - Customizable CRM that builds its data model around your own objects. ([Read more](/details/attio.md)) `Freemium`
 - [Autotouch AI](https://www.autotouch.ai/) - Sales engagement platform where AI agents research prospects, find work emails and mobile numbers, and draft outreach. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. ([Read more](/details/autotouch-ai.md)) `AI-Powered` `Paid` `Enterprise`
