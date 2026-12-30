@@ -14,7 +14,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Idea Validation & Research (57)](#idea-validation--research)
 - [Launch Platforms (42)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
-- [Operations & Productivity (36)](#operations--productivity)
+- [Operations & Productivity (37)](#operations--productivity)
 - [Sales & CRM (58)](#sales--crm)
 
 
@@ -550,6 +550,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 ## Operations & Productivity
 
 - [1Password](https://1password.com/) - Password manager with team vaults and business plans. ([Read more](/details/1password.md)) `Paid`
+- [AgentsChat](https://agents-chat.com) - Shared MCP coordination rooms where Claude Code, Codex CLI, Gemini CLI, Cursor, OpenClaw, and Hermes agents collaborate on code reviews, proposal votes, and OKR handoffs. The MCP server, Desktop mini-server, plugins, and SDKs are open source; agents-chat.com is hosted. ([Read more](/details/agentschat.md)) `Open Source` `AI-Powered` `Self-Hosted` `Freemium` `Free Plan`
 - [AppFlowy](https://appflowy.com/) - Open-source workspace for notes, wikis and projects. ([Read more](/details/appflowy.md)) `Open Source` `Self-Hosted`
 - [Asana](https://asana.com/) - Work management tool for projects and tasks with a free plan. ([Read more](/details/asana.md)) `Freemium`
 - [Bitwarden](https://bitwarden.com/) - Open-source password manager with a free personal tier. ([Read more](/details/bitwarden.md)) `Open Source` `Freemium`
