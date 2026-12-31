@@ -9,9 +9,9 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Building & Prototyping (84)](#building--prototyping)
 - [Customer Support (32)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
-- [Growth & Marketing (84)](#growth--marketing)
+- [Growth & Marketing (85)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
-- [Idea Validation & Research (57)](#idea-validation--research)
+- [Idea Validation & Research (58)](#idea-validation--research)
 - [Launch Platforms (42)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (37)](#operations--productivity)
@@ -342,6 +342,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Sofia](https://www.sofia-post.com/en) - Social media planning and scheduling for small teams using their own photos. ([Read more](/details/sofia.md)) `Freemium` `Free Plan`
 - [SpokesX](https://www.spokesx.com/) - Cloud workspace for startups and lean marketing teams to produce script-driven AI spokesperson and prompt-based marketing videos with isolated brand spaces, reusable virtual actors, upfront credit quotes, pre-publish review, and local MP4 downloads. Paid plans from $49/month; free no-login planning tools. ([Read more](/details/spokesx.md)) `AI-Powered` `Paid`
 - [Sprout Social](https://sproutsocial.com/) - Social media management platform for publishing, engagement and reporting. ([Read more](/details/sprout-social.md)) `Paid`
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) - Free check that asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name a brand and who they name instead. ([Read more](/details/staila-ai-visibility-checker.md)) `Free Plan` `AI-Powered`
 - [Substack](https://substack.com/) - Publishing platform for newsletters with optional paid subscriptions. ([Read more](/details/substack.md)) `Free Plan`
 - [Surfer SEO](https://surfer.ai/) - Platform for tracking and improving how often a brand is mentioned in AI answers and search results, with content tools for ranking. ([Read more](/details/surfer-seo.md)) `Paid`
 - [Synthesia](https://www.synthesia.io/) - Creates videos with AI avatars from a text script. ([Read more](/details/synthesia.md)) `Freemium` `AI-Powered`
@@ -404,6 +405,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 
 ## Idea Validation & Research
 
+- [Altworthy](https://altworthy.com/) - Find alternatives to Big Tech apps and check competitors’ ownership, pricing and licenses against dated sources. ([Read more](/details/altworthy.md)) `Free Plan`
 - [AnswerThePublic](https://answerthepublic.com/) - Turns a keyword into the questions and phrases people type into search engines, useful for demand research. ([Read more](/details/answerthepublic.md)) `Freemium`
 - [Canny](https://canny.io/) - Feedback board where users submit and vote on feature requests, with a roadmap and changelog. ([Read more](/details/canny.md)) `Freemium`
 - [Condens](https://condens.io/) - User research repository for transcribing, tagging and sharing interview findings. ([Read more](/details/condens.md)) `Freemium`
