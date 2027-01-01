@@ -7,7 +7,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Analytics & Metrics (47)](#analytics--metrics)
 - [Banking & Finance (43)](#banking--finance)
 - [Building & Prototyping (84)](#building--prototyping)
-- [Customer Support (32)](#customer-support)
+- [Customer Support (33)](#customer-support)
 - [Fundraising Tools (30)](#fundraising-tools)
 - [Growth & Marketing (85)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
@@ -228,6 +228,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Missive](https://missiveapp.com/) - Shared inbox for teams with chat. ([Read more](/details/missive.md)) `Freemium`
 - [Nextra](https://nextra.site/) - Next.js-based framework for documentation sites. ([Read more](/details/nextra.md)) `Open Source`
 - [osTicket](https://osticket.com/) - Open-source support ticketing system. ([Read more](/details/osticket.md)) `Open Source` `Self-Hosted`
+- [Peeve](https://peeve.ai/) - AI customer support agent for SaaS that replaces your help desk or syncs with Zendesk, with an 81-tool remote MCP server and REST API. ([Read more](/details/peeve.md)) `AI-Powered` `Paid`
 - [Plain](https://www.plain.com/) - Customer support tool built for technical products. ([Read more](/details/plain.md)) `Freemium`
 - [Pylon](https://www.usepylon.com/) - Support platform for B2B companies that works with Slack and shared channels. ([Read more](/details/pylon.md)) `Paid`
 - [Tawk.to](https://www.tawk.to/) - Free live chat widget for websites. ([Read more](/details/tawk-to.md)) `Free Plan`
