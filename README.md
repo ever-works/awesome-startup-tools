@@ -464,6 +464,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Viral Loops](https://viral-loops.com/) - Referral and waitlist campaign tool for pre-launch sign-up growth. ([Read more](/details/viral-loops.md)) `Paid`
 - [Whimsical](https://whimsical.com/) - Visual workspace for flowcharts, wireframes and mind maps. ([Read more](/details/whimsical.md)) `Freemium`
 - [Wynter](https://wynter.com/) - Message testing service where target buyers review landing page copy and give feedback. ([Read more](/details/wynter.md)) `Paid`
+- [Feedvote](https://feedvote.app) - Customer feedback boards, feature voting, public roadmaps, and changelogs.
 
 ## Launch Platforms
 
