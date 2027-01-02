@@ -11,7 +11,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Fundraising Tools (30)](#fundraising-tools)
 - [Growth & Marketing (85)](#growth--marketing)
 - [Hiring & HR (43)](#hiring--hr)
-- [Idea Validation & Research (58)](#idea-validation--research)
+- [Idea Validation & Research (59)](#idea-validation--research)
 - [Launch Platforms (42)](#launch-platforms)
 - [Legal & Incorporation (37)](#legal--incorporation)
 - [Operations & Productivity (37)](#operations--productivity)
@@ -415,6 +415,7 @@ A curated directory of tools and services for early-stage startups: validation, 
 - [Dovetail](https://dovetail.com/) - Customer research workspace that ingests and organizes feedback and interviews, analyzes them and serves answers with citations to people and AI agents. ([Read more](/details/dovetail.md)) `Freemium`
 - [Exploding Topics](https://explodingtopics.com/) - Lists topics and products whose search interest is rising, so founders can spot trends early. ([Read more](/details/exploding-topics.md)) `Freemium`
 - [F5Bot](https://f5bot.com/) - Free service that emails you when chosen keywords appear on Reddit and Hacker News. ([Read more](/details/f5bot.md)) `Free Plan`
+- [Feedvote](https://feedvote.app) - Feedback boards with voting, public roadmaps and changelogs, synced with Linear, Jira Cloud and GitHub Issues. ([Read more](/details/feedvote.md)) `Freemium`
 - [Fider](https://fider.io/) - Open-source feedback portal where customers suggest and vote on product ideas. ([Read more](/details/fider.md)) `Open Source` `Self-Hosted`
 - [FigJam](https://www.figma.com/figjam/) - Whiteboard from Figma for brainstorming, flows and workshops. ([Read more](/details/figjam.md)) `Freemium`
 - [Fillout](https://www.fillout.com/) - Form builder with conditional logic and integrations to databases and payment tools. ([Read more](/details/fillout.md)) `Freemium`
